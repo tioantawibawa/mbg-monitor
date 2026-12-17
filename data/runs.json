@@ -45870,5 +45870,924 @@
     "total_articles": 4876,
     "failed_queries": 0,
     "last_success_at": "2026-12-16T18:45:39.123108+07:00"
+  },
+  {
+    "started_at": "2026-12-17T12:50:21.066078+07:00",
+    "requested_start": "2026-12-10",
+    "requested_end_exclusive": "2026-12-18",
+    "queries": [
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 96,
+        "possibly_capped": true,
+        "subdivided": true
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Aceh",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Aceh+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 55,
+        "accepted": 41,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Sumatera Utara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sumatera+Utara+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 59,
+        "accepted": 22,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Sumatera Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sumatera+Barat+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 42,
+        "accepted": 35,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Riau",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Riau+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 28,
+        "accepted": 25,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Kepulauan Riau",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kepulauan+Riau+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 14,
+        "accepted": 10,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Jambi",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Jambi+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 27,
+        "accepted": 21,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Sumatera Selatan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sumatera+Selatan+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 67,
+        "accepted": 38,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Bengkulu",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Bengkulu+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 50,
+        "accepted": 28,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Lampung",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Lampung+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 70,
+        "accepted": 42,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Kepulauan Bangka Belitung",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kepulauan+Bangka+Belitung+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 10,
+        "accepted": 3,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "DKI Jakarta",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+DKI+Jakarta+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 42,
+        "accepted": 19,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Banten",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Banten+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 63,
+        "accepted": 44,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Jawa Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Jawa+Barat+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 64,
+        "accepted": 55,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Jawa Tengah",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Jawa+Tengah+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 67,
+        "accepted": 54,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "DI Yogyakarta",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+DI+Yogyakarta+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 52,
+        "accepted": 33,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Jawa Timur",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Jawa+Timur+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 63,
+        "accepted": 54,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Bali",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Bali+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 64,
+        "accepted": 57,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Nusa Tenggara Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Nusa+Tenggara+Barat+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 24,
+        "accepted": 4,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Nusa Tenggara Timur",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Nusa+Tenggara+Timur+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 15,
+        "accepted": 1,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Kalimantan Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Barat+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 44,
+        "accepted": 42,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Kalimantan Tengah",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Tengah+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 40,
+        "accepted": 27,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Kalimantan Selatan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Selatan+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 52,
+        "accepted": 40,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Kalimantan Timur",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Timur+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 57,
+        "accepted": 35,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Kalimantan Utara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Utara+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 23,
+        "accepted": 15,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Sulawesi Utara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Utara+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 10,
+        "accepted": 3,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Gorontalo",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Gorontalo+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 23,
+        "accepted": 20,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Sulawesi Tengah",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Tengah+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 26,
+        "accepted": 22,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Sulawesi Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Barat+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 13,
+        "accepted": 7,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Sulawesi Selatan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Selatan+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 63,
+        "accepted": 40,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Sulawesi Tenggara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Tenggara+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 15,
+        "accepted": 4,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Maluku Utara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Maluku+Utara+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 12,
+        "accepted": 5,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Maluku",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Maluku+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 28,
+        "accepted": 24,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Papua Barat Daya",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Barat+Daya+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 23,
+        "accepted": 13,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Papua Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Barat+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 43,
+        "accepted": 26,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Papua Tengah",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Tengah+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 41,
+        "accepted": 17,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Papua Pegunungan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Pegunungan+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 41,
+        "accepted": 11,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Papua Selatan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Selatan+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 49,
+        "accepted": 43,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-17",
+        "area": "Papua",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+after%3A2026-12-09+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 61,
+        "accepted": 50,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 58,
+        "accepted": 2,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Aceh",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Aceh+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 8,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Sumatera Utara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sumatera+Utara+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 15,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Sumatera Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sumatera+Barat+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 2,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Riau",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Riau+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 1,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Kepulauan Riau",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kepulauan+Riau+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 0,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Jambi",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Jambi+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 1,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Sumatera Selatan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sumatera+Selatan+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 5,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Bengkulu",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Bengkulu+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 3,
+        "accepted": 1,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Lampung",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Lampung+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 16,
+        "accepted": 1,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Kepulauan Bangka Belitung",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kepulauan+Bangka+Belitung+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 0,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "DKI Jakarta",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+DKI+Jakarta+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 2,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Banten",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Banten+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 4,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Jawa Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Jawa+Barat+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 22,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Jawa Tengah",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Jawa+Tengah+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 15,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "DI Yogyakarta",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+DI+Yogyakarta+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 3,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Jawa Timur",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Jawa+Timur+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 16,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Bali",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Bali+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 7,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Nusa Tenggara Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Nusa+Tenggara+Barat+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 1,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Nusa Tenggara Timur",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Nusa+Tenggara+Timur+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 4,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Kalimantan Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Barat+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 6,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Kalimantan Tengah",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Tengah+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 3,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Kalimantan Selatan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Selatan+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 0,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Kalimantan Timur",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Timur+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 16,
+        "accepted": 2,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Kalimantan Utara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Kalimantan+Utara+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 5,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Sulawesi Utara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Utara+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 0,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Gorontalo",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Gorontalo+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 2,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Sulawesi Tengah",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Tengah+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 1,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Sulawesi Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Barat+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 2,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Sulawesi Selatan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Selatan+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 3,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Sulawesi Tenggara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Sulawesi+Tenggara+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 1,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Maluku Utara",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Maluku+Utara+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 1,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Maluku",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Maluku+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 3,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Papua Barat Daya",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Barat+Daya+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 0,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Papua Barat",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Barat+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 2,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Papua Tengah",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Tengah+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 4,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Papua Pegunungan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Pegunungan+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 1,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Papua Selatan",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+Selatan+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 1,
+        "accepted": 0,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "area": "Papua",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan+Papua+after%3A2026-12-16+before%3A2026-12-18&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 9,
+        "accepted": 1,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-13",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-09+before%3A2026-12-13&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 82,
+        "possibly_capped": true,
+        "subdivided": true
+      },
+      {
+        "start": "2026-12-13",
+        "end": "2026-12-17",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-12+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 94,
+        "possibly_capped": true,
+        "subdivided": true
+      },
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-11",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-09+before%3A2026-12-11&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 73,
+        "accepted": 11,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-11",
+        "end": "2026-12-13",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-10+before%3A2026-12-13&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 75,
+        "possibly_capped": true,
+        "subdivided": true
+      },
+      {
+        "start": "2026-12-13",
+        "end": "2026-12-15",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-12+before%3A2026-12-15&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 44,
+        "possibly_capped": true,
+        "subdivided": true
+      },
+      {
+        "start": "2026-12-15",
+        "end": "2026-12-17",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-14+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 75,
+        "possibly_capped": true,
+        "subdivided": true
+      },
+      {
+        "start": "2026-12-11",
+        "end": "2026-12-12",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-10+before%3A2026-12-12&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 62,
+        "possibly_capped": true
+      },
+      {
+        "start": "2026-12-12",
+        "end": "2026-12-13",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-11+before%3A2026-12-13&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 42,
+        "possibly_capped": true
+      },
+      {
+        "start": "2026-12-13",
+        "end": "2026-12-14",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-12+before%3A2026-12-14&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 94,
+        "accepted": 54,
+        "possibly_capped": false
+      },
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-15",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-13+before%3A2026-12-15&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 37,
+        "possibly_capped": true
+      },
+      {
+        "start": "2026-12-15",
+        "end": "2026-12-16",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-14+before%3A2026-12-16&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 100,
+        "accepted": 58,
+        "possibly_capped": true
+      },
+      {
+        "start": "2026-12-16",
+        "end": "2026-12-17",
+        "area": "Nasional",
+        "url": "https://news.google.com/rss/search?q=%28MBG+OR+%22makan+bergizi+gratis%22%29+keracunan++after%3A2026-12-15+before%3A2026-12-17&hl=id&gl=ID&ceid=ID%3Aid",
+        "status": "ok",
+        "feed_items": 86,
+        "accepted": 37,
+        "possibly_capped": false
+      }
+    ],
+    "added": 21,
+    "status": "ok",
+    "finished_at": "2026-12-17T12:51:41.176369+07:00",
+    "total_articles": 4897,
+    "failed_queries": 0,
+    "last_success_at": "2026-12-17T12:51:41.176369+07:00"
   }
 ]
