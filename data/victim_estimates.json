@@ -119223,12 +119223,32 @@
       "cluster_id": "",
       "decision": "Di luar subtotal",
       "dedupe_reason": ""
+    },
+    {
+      "article_id": "0c34ed72ab8b91b045a92bfd",
+      "title": "Keracunan Massal MBG di Jayapura, DPR Minta Program MBG di Tanah Papua Dihentikan Sementara",
+      "source": "gesuri.id",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNWEtQTI5a2tQWkw3Ym9Sem9VaGkxWHRwMmkwZVc4cEV1RkVEaDhiaDJJOTlqa2FCRkR1OEdLbDVxRmVtRloyWktXNHZGYVNQYlg4QW1ZLW9jaXdHV2ZDR3lSNWxVRGNZNHY3emhSejhGS1dZLVEwSHFtQnh3Y21BeU10Q2pIR3RjMURsNzZWQU1VZldQOFZLZ3JPdVE3YkU3NWJxUHVLNnhFRjgxd3huVXo1SUEzaFRXLVhEbVkyN0JadXR3TkZPRWNjNlowWGRoUVHSAdcBQVVfeXFMTzRpNnBIREg3TGNkMjY2N1NyRFE5RHNZem85eWZYbGZaLWt0TFJEQTJDNTFUX1FQREFsU0lLX1dYd21RcUZsN0MtMGlEU2R3d3hHbktRdWN4R2YycEJzekZYMHA1ZDVYSUI1TVVmMmdkcWRMbHZTdDBER1QzTGZFNTRid3dySEFJUG9ZT2ZaaEdKdVg1ekhFcFNwU0Eyc0xjbVpxblc4dDRWM1h6cS1DZ1Zsdi1hX1A1WEtqdVY0bHpTbW1oLU04OEVzUHV0bUZYOHE4MXl1T28?oc=5",
+      "published_at": "2026-12-31T22:01:00+07:00",
+      "published_date": "2026-12-31",
+      "province": "Papua",
+      "district": "Jayapura",
+      "locality": "",
+      "location_reason": "Kamus nama wilayah pada judul",
+      "extracted_counts": [],
+      "candidate_count": null,
+      "exclusion_reason": "Tidak ada angka orang eksplisit yang dapat diekstrak",
+      "disputed": false,
+      "disputed_total": false,
+      "cluster_id": "",
+      "decision": "Di luar subtotal",
+      "dedupe_reason": ""
     }
   ],
   "summary": {
     "method": "title-victims-v1",
     "window_days": 14,
-    "article_count": 5094,
+    "article_count": 5095,
     "articles_with_counts": 1518,
     "included_clusters": 127,
     "estimated_victims": 25180,
